@@ -1,0 +1,17 @@
+name: q2_v4
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10.21
+  - pip
+  - pip:
+      - torch==2.5.1
+      - numpy==1.26.4
+      - transformers==4.46.3
+      - safetensors>=0.4,<1
+      - scikit-learn==1.7.2
+      - matplotlib==3.8.4
+      - pandas==2.2.2
+      - Pillow>=9
